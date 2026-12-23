@@ -17,7 +17,7 @@
 
 - 📫 How to reach me **satyam10april02@gmail.com**
 
-- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1Mas8XgE1YtZB19stUz9BDYESW7j1CXTI/view)
+- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1oFZ-Hp-IRHuddzii8ptqDSR12EAc0tgc/view?usp=sharing)
 
 - ⚡ Fun fact **I am funny**
 
